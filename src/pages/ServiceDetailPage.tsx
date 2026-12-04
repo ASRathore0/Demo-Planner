@@ -10,6 +10,7 @@ import {
 import { EditorialReveal, ImageReveal } from '../components/MotionPrimitives';
 import { BRAND_INFO, SERVICES } from '../data/weddingData';
 import { buildWhatsAppUrl } from '../services/api';
+import { assetUrl } from '../utils/assetUrl';
 
 export const ServiceDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -39,7 +40,7 @@ export const ServiceDetailPage: React.FC = () => {
           <div className="lg:col-span-7">
             <ImageReveal className="overflow-hidden bg-[#EFE9DE]">
               <img
-                src={service.image}
+                src={assetUrl(service.image)}
                 alt={service.imageAlt}
                 className="aspect-[4/3] w-full object-cover"
               />
@@ -129,7 +130,7 @@ export const ServiceDetailPage: React.FC = () => {
               >
                 <div className="overflow-hidden bg-[#EFE9DE]">
                   <img
-                    src={item.image}
+                    src={assetUrl(item.image)}
                     alt={item.imageAlt}
                     loading="lazy"
                     className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105"

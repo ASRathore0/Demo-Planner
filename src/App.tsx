@@ -10,7 +10,7 @@ import { ServiceDetailPage } from './pages/ServiceDetailPage';
 export function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <div className="min-h-screen bg-[#F8F5EF] text-[#151515]">
           <Header />
           <Routes>

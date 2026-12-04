@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import { InstagramIcon } from './InstagramIcon';
 import { BRAND_INFO, INSTAGRAM_POSTS } from '../data/weddingData';
 import { EditorialReveal } from './MotionPrimitives';
+import { assetUrl } from '../utils/assetUrl';
 
 export const InstagramSection: React.FC = () => {
   return (
@@ -78,7 +79,7 @@ export const InstagramSection: React.FC = () => {
                 className="group relative block overflow-hidden bg-[#1F1E1C]"
               >
                 <img
-                  src={post.image}
+                  src={assetUrl(post.image)}
                   alt={post.alt}
                   loading="lazy"
                   className="aspect-[3/4] w-full object-cover transition-transform duration-700 group-hover:scale-105"

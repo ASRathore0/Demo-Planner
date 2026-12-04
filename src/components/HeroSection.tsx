@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowDown, ArrowRight } from 'lucide-react';
 import { BRAND_INFO } from '../data/weddingData';
+import { assetUrl } from '../utils/assetUrl';
 
 export const HeroSection: React.FC = () => {
   const shouldReduceMotion = useReducedMotion();
@@ -116,7 +117,7 @@ export const HeroSection: React.FC = () => {
       {/* Background Visual Layer: Optimised Image Always Visible Behind Mobile Video */}
       <div className="absolute inset-0 z-0 overflow-hidden bg-[#151515]">
         <img
-          src="/images/hero-entrance.webp"
+          src={assetUrl('/images/hero-entrance.webp')}
           alt="Royal Indian bride and groom entrance with cold sparkler fountains and mist in Lucknow"
           fetchPriority="high"
           className={`h-full w-full object-cover object-center ${
@@ -133,14 +134,14 @@ export const HeroSection: React.FC = () => {
             loop
             playsInline
             preload="auto"
-            poster="/images/hero-entrance.webp"
+            poster={assetUrl('/images/hero-entrance.webp')}
             onPlaying={() => setVideoReady(true)}
             onError={() => setVideoReady(false)}
             className={`pointer-events-none absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-700 md:hidden ${
               videoReady ? 'opacity-100' : 'opacity-0'
             }`}
           >
-            <source src="/videos/hero-mobile.mp4" type="video/mp4" />
+            <source src={assetUrl('/videos/hero-mobile.mp4')} type="video/mp4" />
           </video>
         )}
 

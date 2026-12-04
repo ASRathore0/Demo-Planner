@@ -13,6 +13,7 @@ import { PORTFOLIO_ITEMS } from '../data/weddingData';
 import { buildWhatsAppUrl } from '../services/api';
 import type { PortfolioCategory, PortfolioItem } from '../types/wedding';
 import { EditorialReveal } from './MotionPrimitives';
+import { assetUrl } from '../utils/assetUrl';
 
 const CATEGORIES: PortfolioCategory[] = [
   'All',
@@ -149,7 +150,7 @@ export const PortfolioSection: React.FC = () => {
                 >
                   <div className="relative overflow-hidden">
                     <img
-                      src={item.mediaType === 'video' ? item.poster || item.src : item.src}
+                      src={assetUrl(item.mediaType === 'video' ? item.poster || item.src : item.src)}
                       alt={item.alt}
                       loading="lazy"
                       className={`w-full ${aspectClass} object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]`}
@@ -234,8 +235,8 @@ export const PortfolioSection: React.FC = () => {
               <div className="relative flex items-center justify-center bg-[#101010] lg:col-span-8">
                 {selectedItem.mediaType === 'video' ? (
                   <video
-                    src={selectedItem.src}
-                    poster={selectedItem.poster}
+                    src={assetUrl(selectedItem.src)}
+                    poster={selectedItem.poster ? assetUrl(selectedItem.poster) : undefined}
                     controls
                     autoPlay
                     playsInline
@@ -243,7 +244,7 @@ export const PortfolioSection: React.FC = () => {
                   />
                 ) : (
                   <img
-                    src={selectedItem.src}
+                    src={assetUrl(selectedItem.src)}
                     alt={selectedItem.alt}
                     className="max-h-[55vh] w-full object-contain lg:max-h-[82vh]"
                   />

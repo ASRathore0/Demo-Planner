@@ -4,6 +4,7 @@ import { ArrowRight, MessageCircle } from 'lucide-react';
 import { SERVICES } from '../data/weddingData';
 import { buildWhatsAppUrl } from '../services/api';
 import { EditorialReveal, ImageReveal } from './MotionPrimitives';
+import { assetUrl } from '../utils/assetUrl';
 
 export const ServicesSection: React.FC = () => {
   return (
@@ -59,7 +60,7 @@ export const ServicesSection: React.FC = () => {
                       className="group relative block overflow-hidden bg-[#1F1E1C]"
                     >
                       <img
-                        src={service.image}
+                        src={assetUrl(service.image)}
                         alt={service.imageAlt}
                         loading="lazy"
                         className="aspect-[4/3] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"

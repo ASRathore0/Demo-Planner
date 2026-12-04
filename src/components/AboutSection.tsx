@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { BRAND_INFO } from '../data/weddingData';
 import { EditorialReveal, ImageReveal } from './MotionPrimitives';
+import { assetUrl } from '../utils/assetUrl';
 
 export const AboutSection: React.FC = () => {
   const scrollTo = (id: string) => {
@@ -20,7 +21,7 @@ export const AboutSection: React.FC = () => {
             <ImageReveal className="relative">
               <div className="relative overflow-hidden bg-[#EFE9DE]">
                 <img
-                  src="/images/Fireworks.jpg"
+                  src={assetUrl('/images/Fireworks.jpg')}
                   alt="Luxury Indian wedding floral mandap and brass lanterns in a Lucknow heritage courtyard"
                   loading="lazy"
                   className="aspect-[3/4] w-full object-cover"
