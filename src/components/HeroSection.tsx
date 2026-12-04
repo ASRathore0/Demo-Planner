@@ -212,11 +212,11 @@ export const HeroSection: React.FC = () => {
             transition={{ duration: 0.9, delay: 0.45 }}
             className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-[#FFFFFF]/15 pt-5 text-xs tracking-wide text-[#D9CCB8]"
           >
-            <span>Lucknow, Uttar Pradesh</span>
+            {/* <span>Lucknow, Uttar Pradesh</span> */}
+            {/* <span className="text-[#C6A66B]" aria-hidden="true">•</span> */}
+            <span>{BRAND_INFO.instagramFollowers} Insta Community</span>
             <span className="text-[#C6A66B]" aria-hidden="true">•</span>
-            <span>{BRAND_INFO.instagramFollowers} Instagram Community</span>
-            <span className="text-[#C6A66B]" aria-hidden="true">•</span>
-            <span>{BRAND_INFO.instagramPostsCount} Curated Celebration Moments</span>
+            <span>{BRAND_INFO.instagramPostsCount} Celebration Moments</span>
           </motion.div>
         </div>
       </div>
