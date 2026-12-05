@@ -210,13 +210,34 @@ export const HeroSection: React.FC = () => {
             initial={shouldReduceMotion ? false : { opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.9, delay: 0.45 }}
-            className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-[#FFFFFF]/15 pt-5 text-xs tracking-wide text-[#D9CCB8]"
+            className="mt-8 grid grid-cols-2 items-center border-t border-[#FFFFFF]/15 pt-4 sm:mt-10 sm:flex sm:w-fit sm:gap-8 sm:pt-5"
           >
-            {/* <span>Lucknow, Uttar Pradesh</span> */}
-            {/* <span className="text-[#C6A66B]" aria-hidden="true">•</span> */}
-            <span>{BRAND_INFO.instagramFollowers} Insta Community</span>
-            <span className="text-[#C6A66B]" aria-hidden="true">•</span>
-            <span>{BRAND_INFO.instagramPostsCount} Celebration Moments</span>
+            <div className="pr-3 sm:pr-0">
+              <span className="font-editorial block text-2xl leading-none font-medium text-[#DFC799] sm:text-3xl">
+                {BRAND_INFO.instagramFollowers}
+              </span>
+              <span className="mt-1.5 block whitespace-nowrap text-[9.5px] font-medium uppercase tracking-[0.15em] text-[#D9CCB8] sm:text-[10.5px]">
+                Insta Community
+              </span>
+            </div>
+
+            <div className="border-l border-[#C6A66B]/30 pl-4 sm:pl-8">
+              <span className="font-editorial block text-2xl leading-none font-medium text-[#DFC799] sm:text-3xl">
+                {BRAND_INFO.instagramPostsCount}
+              </span>
+              <span className="mt-1.5 block whitespace-nowrap text-[9.5px] font-medium uppercase tracking-[0.15em] text-[#D9CCB8] sm:text-[10.5px]">
+                Celebration Moments
+              </span>
+            </div>
+
+            <div className="hidden border-l border-[#C6A66B]/30 pl-8 sm:block">
+              <span className="font-editorial block text-2xl leading-none font-medium text-[#FFFFFF] sm:text-3xl">
+                Lucknow
+              </span>
+              <span className="mt-1.5 block whitespace-nowrap text-[10.5px] font-medium uppercase tracking-[0.15em] text-[#D9CCB8]">
+                Uttar Pradesh
+              </span>
+            </div>
           </motion.div>
         </div>
       </div>
