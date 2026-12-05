@@ -187,7 +187,7 @@ export const HeroSection: React.FC = () => {
             transition={{ duration: 0.8, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
             className="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center sm:gap-4"
           >
-            <button
+            {/* <button
               type="button"
               onClick={() => scrollTo('experiences')}
               className="group inline-flex cursor-pointer items-center justify-center gap-3 border border-[#F8F5EF]/45 bg-[#151515]/50 px-7 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-[#F8F5EF] backdrop-blur-sm transition-all hover:border-[#C6A66B] hover:text-[#DFC799] sm:border-[#C6A66B] sm:bg-[#C6A66B] sm:text-[#151515] sm:backdrop-blur-none sm:hover:border-[#DFC799] sm:hover:bg-[#DFC799] sm:hover:text-[#151515]"
@@ -202,7 +202,7 @@ export const HeroSection: React.FC = () => {
               className="inline-flex cursor-pointer items-center justify-center border border-[#F8F5EF]/45 bg-[#151515]/50 px-7 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-[#F8F5EF] backdrop-blur-sm transition-all hover:border-[#C6A66B] hover:text-[#DFC799]"
             >
               Plan Your Wedding
-            </button>
+            </button> */}
           </motion.div>
 
           {/* Subtle Editorial Trust Strip (Strictly factual brand facts) */}
